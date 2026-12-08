@@ -1,17 +1,20 @@
 {
   "name": "node-todo-app",
   "version": "1.0.0",
-  "description": "",
+  "description": "RESTful todo CRUD API with Node.js, Express and MongoDB",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js"
   },
   "keywords": [],
   "author": "Mohamed Elbana",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.16.3",
-    "joi": "^13.7.0",
-    "mongoose": "^5.3.0"
+    "express": "^4.22.3",
+    "joi": "^17.13.9",
+    "mongoose": "^8.24.12"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
